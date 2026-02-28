@@ -1,0 +1,62 @@
+name: IntegratedPlugin
+version: 1.0.0
+main: com.example.integrated.IntegratedPlugin
+api-version: "1.21"
+author: YourName
+description: Объединенный плагин коллекций, навыков и мобов
+
+commands:
+  collection:
+    description: Открыть меню коллекций
+    usage: /<command> [mining|fishing|farming|woodcutting|hunting|reload]
+    aliases: [collections, coll]
+    permission: integrated.collections
+
+  menu:
+    description: Открыть главное меню
+    usage: /<command> [skills|collections|reload]
+    aliases: [skills, m, skillsmenu]  # Добавлен aliases skillsmenu
+    permission: integrated.use
+
+  spawnmob:
+    description: Открыть меню спавна мобов
+    usage: /<command> [spawn|menu|list|reload] [тип] [количество]
+    aliases: [mobspawn, sm]
+    permission: integrated.mobs
+
+  test:
+    description: Тестовая команда для администраторов
+    usage: /<command> [collections|skills|mobs|integration]
+    aliases: [debug]
+    permission: integrated.admin
+
+permissions:
+  integrated.*:
+    description: Все права плагина
+    default: op
+    children:
+      integrated.use: true
+      integrated.admin: true
+      integrated.collections: true
+      integrated.skills: true
+      integrated.mobs: true
+
+  integrated.use:
+    description: Базовое использование
+    default: true
+
+  integrated.admin:
+    description: Административные права
+    default: op
+
+  integrated.collections:
+    description: Доступ к коллекциям
+    default: true
+
+  integrated.skills:
+    description: Доступ к навыкам
+    default: true
+
+  integrated.mobs:
+    description: Доступ к мобам
+    default: true

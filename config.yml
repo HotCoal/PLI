@@ -1,0 +1,119 @@
+# ============================================
+# INTEGRATED PLUGIN - ОСНОВНАЯ КОНФИГУРАЦИЯ
+# Версия: 1.0.0
+# ============================================
+
+settings:
+  language: "ru"
+  auto-save: 5
+  debug: false
+
+collections:
+  enabled: true
+  types:
+    mining:
+      name: "⛏ Майнинг"
+      enabled: true
+      icon: "DIAMOND_PICKAXE"
+      slot: 22
+    farming:
+      name: "🌾 Фермерство"
+      enabled: true
+      icon: "IRON_HOE"
+      slot: 20
+    woodcutting:
+      name: "🪓 Рубка леса"
+      enabled: true
+      icon: "IRON_AXE"
+      slot: 24
+    fishing:
+      name: "🎣 Рыбалка"
+      enabled: true
+      icon: "FISHING_ROD"
+      slot: 30
+    hunting:
+      name: "🏹 Охота"
+      enabled: true
+      icon: "BOW"
+      slot: 32
+
+skills:
+  enabled: true
+  max-level: 100
+  xp-formula: "linear"
+  base-xp: 100
+
+  types:
+    combat:
+      name: "⚔ Бой"
+      enabled: true
+      icon: "DIAMOND_SWORD"
+      color: "§c"
+      slot: 11
+    mining:
+      name: "⛏ Шахтерство"
+      enabled: true
+      icon: "DIAMOND_PICKAXE"
+      color: "§7"
+      slot: 13
+    woodcutting:
+      name: "🪓 Рубка"
+      enabled: true
+      icon: "DIAMOND_AXE"
+      color: "§6"
+      slot: 15
+    farming:
+      name: "🌾 Фермерство"
+      enabled: true
+      icon: "IRON_HOE"
+      color: "§a"
+      slot: 29
+    fishing:
+      name: "🎣 Рыбалка"
+      enabled: true
+      icon: "FISHING_ROD"
+      color: "§b"
+      slot: 31
+    enchanting:
+      name: "✨ Чародейство"
+      enabled: true
+      icon: "ENCHANTING_TABLE"
+      color: "§d"
+      slot: 33
+
+mobs:
+  enabled: true
+  spawn:
+    natural-spawn: true
+    max-per-world: 50
+    worlds:
+      - "world"
+      - "world_nether"
+      - "world_the_end"
+
+  types:
+    ghoul:
+      name: "§aВурдалак"
+      enabled: true
+      health: 40.0
+      damage: 6.0
+      speed: 0.25
+      skill-xp: 15
+    skinwalker:
+      name: "§5Скинвокер"
+      enabled: true
+      health: 100.0
+      damage: 12.0
+      speed: 0.35
+      skill-xp: 35
+
+storage:
+  type: "yaml"
+  yaml:
+    player-data-folder: "player-data"
+    auto-backup: true
+
+messages:
+  prefix: "§8[§6Интегрировано§8] §7"
+  no-permission: "§c❌ У вас нет прав!"
+  only-players: "§c❌ Эта команда только для игроков!"
